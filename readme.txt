@@ -2,7 +2,7 @@
 Contributors: inc2734, rocketmartue
 Donate link: https://www.amazon.co.jp/registry/wishlist/39ANKRNSTNW40
 Tags: gutenberg, block, blocks, editor, page builder
-Stable tag: 13.0.2
+Stable tag: 13.0.3
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
