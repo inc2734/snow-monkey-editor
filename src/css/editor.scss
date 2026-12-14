@@ -7,13 +7,19 @@
 	.components-popover__content {
 		padding: 16px;
 		min-width: 260px;
-		max-height: none !important;
-		overflow: visible !important;
 
 		> * {
 			> * + * {
 				margin-top: 8px;
 			}
+		}
+	}
+
+	// Keep nested menus visible, but let WordPress scroll long palettes.
+	&:not(.sme-popover--inline-color, .sme-popover--inline-background-color, .sme-popover--inline-gradient) {
+		.components-popover__content {
+			max-height: none !important;
+			overflow: visible !important;
 		}
 	}
 
